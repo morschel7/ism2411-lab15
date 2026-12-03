@@ -6,10 +6,13 @@
 
 # SELF-ASSESSMENT - LAB 15
 
+
 # 1. I think my charts communicate the main findings
 # pretty clearly because they have titles and labels.
 # The bar charts make it easy to compare revenue, and
 # the line chart shows how sales change over time.
+# The histogram also shows that most orders are small,
+# while a few large orders make the average higher.
 # I would add exact dollar amounts to the charts if
 # I wanted someone to understand them even faster.
 
@@ -333,7 +336,4 @@ print(
 # This shows that having more orders does not always
 # mean having the biggest average sale.
 
-
-# The histogram also shows that most orders are small,
-# while a few large orders make the average higher.
 
