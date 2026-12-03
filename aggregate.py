@@ -332,3 +332,8 @@ print(
 
 # This shows that having more orders does not always
 # mean having the biggest average sale.
+
+
+# The histogram also shows that most orders are small,
+# while a few large orders make the average higher.
+
